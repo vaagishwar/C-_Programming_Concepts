@@ -1,14 +1,32 @@
-# ⚡ C Programming Concepts
+# ⚡ C++ Programming Concepts
 
-A structured collection of **C Programming concepts, examples, and practice programs** created during my programming learning journey.
+A structured collection of **C++ programming concepts, examples, and practice programs** created during my programming learning journey.
 
-This repository focuses on understanding core C concepts with simple implementations and hands-on coding practice.
+This repository focuses on understanding core C++ concepts with simple implementations and hands-on coding practice.
 
 ---
 
 ## 🚀 Topics Included
 
+- Classes & Objects
+- Constructors & Destructors
+- Function Overloading
+- Data Types
+- Strings
+- Linked List
+- Stack
+- Queue
+- Delegates
+- Security Concepts
+- Regular Expressions
+- Reference Swapping
+- Object-Oriented Programming Basics
 
+---
+
+## 📄 Programs Included
+
+```bash
 Area Volume Room.cpp
 Class and methods.cpp
 Constructor Distruction.cpp
@@ -33,6 +51,7 @@ stack2.cpp
 strings.cpp
 swap with ref.cpp
 swap without temp.cpp
+```
 
 ---
 
@@ -42,13 +61,14 @@ swap without temp.cpp
 C-_Programming_Concepts/
 │
 ├── Basics/
-├── Contructors
+├── Classes/
+├── Constructors/
 ├── Functions/
-├── Arrays/
 ├── Strings/
+├── LinkedList/
 ├── Stack/
-├── Recursion/
-└── Patterns/
+├── Queue/
+└── OOP Concepts/
 ```
 
 ---
@@ -57,7 +77,7 @@ C-_Programming_Concepts/
 
 ### Compile
 
-<kbd>gcc filename.c -o output</kbd>
+<kbd>g++ filename.cpp -o output</kbd>
 
 ### Run
 
@@ -72,9 +92,11 @@ C-_Programming_Concepts/
 ## 💡 Why this Repository?
 
 This repository is built to:
-- Practice C programming consistently
+- Practice C++ programming consistently
 - Strengthen programming fundamentals
-- Improve logic building
+- Improve logical thinking
+- Understand OOP concepts practically
+- Prepare for coding interviews and DSA
 
 ---
 
@@ -85,6 +107,16 @@ Each program is written with focus on:
 - Logic clarity
 - Simplicity
 - Concept understanding
+
+---
+
+## 🚀 Future Improvements
+
+- Add comments for explanation
+- Add advanced OOP concepts
+- Add STL examples
+- Add DSA implementations in C++
+
 ---
 
 ## 🌟 Support
